@@ -1,0 +1,10 @@
+---
+- name: Creating the user with home directory
+  hosts: servers
+  become: yes
+  tasks:
+    - name: Create a user
+      ansible.builtin.user:
+        name: Akshata
+        create_home: yes
+        shell: /bin/bash

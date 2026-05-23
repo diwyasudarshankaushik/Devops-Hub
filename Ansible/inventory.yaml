@@ -1,0 +1,10 @@
+[servers] # first group of servers to install and configure
+  43.113.176.65
+  84.149.128.14
+
+[servers:vars]
+  ansible_user=ubuntu
+  ansible _ssh_private_key_file=/home/ubuntu/keypairname.pem
+
+# [servers:children] # second group of servers to install and configure
+#   424.113.176.65

@@ -1,0 +1,17 @@
+<settings>
+<servers>
+    < For releasing to Nexus >
+    <server>
+        <id>nexus-releases</id>
+        <username>your-nexus-username</username>
+        <password>your-nexus-password</password>
+    </server>
+
+    <For snapshot deployments>
+    <server>
+        <id>nexus-snapshots</id>
+        <username>your-nexus-username</username>
+        <password>your-nexus-password</password>
+    </server>
+</servers>
+</settings>

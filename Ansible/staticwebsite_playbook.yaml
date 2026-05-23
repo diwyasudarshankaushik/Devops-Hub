@@ -1,0 +1,24 @@
+---
+- name: deploying the static website in nginx server
+  hosts: servers
+  become: yes
+  tasks:
+    - name: Install nginx
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+        update_cache: yes
+
+    - name: Start service nginx and ensure it is running
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: yes
+
+    - name: Copy file to nginx server
+      ansible.builtin.copy:
+        src: 2152_event_invitation/
+        dest: /var/www/html
+        owner: ubuntu
+        group: ubuntu
+        mode: '765'
